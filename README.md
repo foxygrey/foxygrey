@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=136&section=header&text=radin&fontSize=42&fontColor=c9d1d9&fontAlign=12&fontAlignY=56" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=136&section=header&text=Radin&fontSize=42&fontColor=c9d1d9&fontAlign=12&fontAlignY=56" width="100%"/>
 
 > linux internals · cloud telephony (voip) · embedded/iot · security & bug bounty
 
